@@ -1,0 +1,10 @@
+streamlit
+pandas
+pypdf
+python-dotenv
+chromadb
+scikit-learn
+numpy
+groq
+python-docx
+

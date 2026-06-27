@@ -1,0 +1,10 @@
+Alex Morgan
+
+Generative AI Engineer with 4 years of experience building Python applications, LLM workflows, prompt engineering systems, and RAG pipelines. Built ChromaDB based vector database search for interview and document analysis.
+
+Skills: Python, Streamlit, FastAPI, SQL, Pandas, LLM, Prompt Engineering, RAG, Vector Database, ChromaDB, LangChain, Groq, Git.
+
+Education: Bachelor of Technology in Computer Science.
+
+Certifications: Certified Machine Learning Practitioner.
+

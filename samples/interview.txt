@@ -1,0 +1,9 @@
+Interviewer: Tell me about a RAG system you have built.
+Candidate: Yes, I built a retrieval augmented generation workflow for a hiring analytics product. I chunked resumes and interview notes, stored them in ChromaDB, and used retrieved context to ground the final evaluation. For example, when a recruiter asked why a candidate matched a role, the system showed overlapping Python, LLM, and vector database experience.
+
+Interviewer: How do you handle unclear requirements?
+Candidate: To answer that, I first restate the goal and ask targeted questions. Then I create a small prototype so the team can react to something concrete. I am excited by collaborative environments because they help reduce ambiguity quickly.
+
+Interviewer: What would you improve in your next project?
+Candidate: I would add stronger evaluation metrics, more examples in the prompt, and a feedback loop from recruiters. Thank you for the question.
+

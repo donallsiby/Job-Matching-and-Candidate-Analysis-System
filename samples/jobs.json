@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Generative AI Engineer",
+    "skills": ["Python", "LLM", "Prompt Engineering", "RAG", "Vector Database", "ChromaDB", "LangChain", "FastAPI"],
+    "years_experience": "3 years",
+    "education": ["Bachelor"],
+    "technologies": ["Python", "ChromaDB", "Groq", "Streamlit"],
+    "responsibilities": [
+      "Build retrieval augmented generation workflows for candidate evaluation.",
+      "Design prompts and evaluation rubrics for interview analysis.",
+      "Integrate persistent vector databases and LLM APIs."
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "skills": ["Python", "SQL", "Pandas", "Data Analysis", "Communication"],
+    "years_experience": "2 years",
+    "education": ["Bachelor"],
+    "technologies": ["Python", "SQL", "Pandas", "Streamlit"],
+    "responsibilities": [
+      "Analyze business data and build dashboards.",
+      "Communicate insights to stakeholders."
+    ]
+  }
+]
+
